@@ -1,7 +1,5 @@
 # 内容：抖音 - 字节
 
-USER-AGENT,douyin*
-DOMAIN-KEYWORD,douyin
 DOMAIN-SUFFIX,douyin.com
 DOMAIN-SUFFIX,douyincdn.com
 DOMAIN-SUFFIX,douyinpay.com
