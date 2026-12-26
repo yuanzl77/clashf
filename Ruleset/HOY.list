@@ -1,7 +1,5 @@
 # HOY tv
 
-
-DOMAIN-KEYWORD,hoy
 DOMAIN-SUFFIX,hoy.tv
 DOMAIN-SUFFIX,api2.hoy.tv
 DOMAIN-SUFFIX,live-stream.hoy.tv
